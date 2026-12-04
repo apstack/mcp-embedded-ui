@@ -2,13 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.5.2] - 2026-12-04
+## [0.5.1] - 2026-12-04
 
 ### Changed
 
 - Consolidated the Python, TypeScript, and Rust SDKs in the protocol repository, retaining their commit histories. Package names, install commands, and public APIs are unchanged.
 - Centralized explorer template synchronization and checked all embedded copies in CI.
 - Updated repository and documentation links to the `apstack` organization.
+
+  The SDKs keep independent versions: Python `0.5.1`, TypeScript `0.5.2`, Rust `0.5.1`.
 
 ## [0.5.0] - 2026-08-20
 

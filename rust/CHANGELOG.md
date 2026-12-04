@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [0.5.2] - 2026-12-04
+## [0.5.1] - 2026-12-04
 
 - Moved development into `rust/` in the shared repository. Crate name and public API are unchanged.
 - Updated the packaged explorer and project metadata to point to the new repository.
