@@ -1,11 +1,11 @@
 # mcp-embedded-ui
 
-A cross-language specification and shared assets for embedding a browser-based tool explorer into any [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) server.
+A cross-language specification, shared assets, and SDKs for embedding a browser-based tool explorer into any [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) server.
 
-**Official SDKs:** 
-[**Python** (PyPI)](https://github.com/aiperceivable/mcp-embedded-ui-python) | 
-[**TypeScript** (npm)](https://github.com/aiperceivable/mcp-embedded-ui-typescript) |
-[**Rust** (crates.io)](https://github.com/aiperceivable/mcp-embedded-ui-rust) |
+**Official SDKs:**
+[**Python** (PyPI)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python) |
+[**TypeScript** (npm)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/typescript) |
+[**Rust** (crates.io)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/rust) |
 [**Go** (Coming Soon)]
 
 ---
@@ -13,7 +13,7 @@ A cross-language specification and shared assets for embedding a browser-based t
 ## Quick Start
 
 === "Python"
-    **SDK:** [aiperceivable/mcp-embedded-ui-python](https://github.com/aiperceivable/mcp-embedded-ui-python)
+    **SDK:** [`python/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python)
 
     ```bash
     pip install mcp-embedded-ui
@@ -36,7 +36,7 @@ A cross-language specification and shared assets for embedding a browser-based t
     ```
 
 === "TypeScript"
-    **SDK:** [aiperceivable/mcp-embedded-ui-typescript](https://github.com/aiperceivable/mcp-embedded-ui-typescript)
+    **SDK:** [`typescript/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/typescript)
 
     ```bash
     npm install mcp-embedded-ui
@@ -55,7 +55,7 @@ A cross-language specification and shared assets for embedding a browser-based t
     ```
 
 === "Rust"
-    **SDK:** [aiperceivable/mcp-embedded-ui-rust](https://github.com/aiperceivable/mcp-embedded-ui-rust)
+    **SDK:** [`rust/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/rust)
 
     ```toml
     # Cargo.toml
@@ -132,29 +132,24 @@ No build step. No CDN. No external dependencies. The entire UI is a single HTML 
 
 ## Working on the Shared Template
 
-`docs/explorer.html` is the source of truth. Each SDK ships a byte-identical
-copy and asserts it in its own suite (the "drift check"), so a change here is
-not finished until the copies follow.
+Edit `docs/explorer.html`, not the embedded SDK copies. From the repository root:
 
 ```bash
-make sync-html      # copy into every checked-out SDK repo, then commit there
-make install-hooks  # one-time per clone: sync automatically after each commit
+make sync-html   # refresh all three embedded copies
+make check-html  # verify byte-for-byte equality without writing files
 ```
 
-`make install-hooks` sets `core.hooksPath` to `.githooks`, whose `post-commit`
-runs the same script — but only for commits that actually touch
-`docs/explorer.html`. Both entry points call `scripts/sync-explorer.sh`; there
-is no second implementation to drift.
+Commit the source and refreshed copies together. CI runs `make check-html`.
+No sibling checkout or Git hook is needed. If you installed the old hook and
+`git config --local --get core.hooksPath` reports `.githooks`, remove that
+setting with `git config --local --unset core.hooksPath`.
 
-The script is deliberately conservative:
+## SDK History
 
-- An SDK repo that is not checked out beside this one is skipped, not an error.
-- A copy already matching the template is left untouched.
-- A copy matching **neither** this working tree **nor** the last commit here is
-  refused, not overwritten — that means someone edited the SDK's copy directly,
-  which is exactly what the drift check exists to surface.
-- Copies are written but never committed; the script prints the `git -C ...`
-  command for each repo that changed.
+Run `git log -- python/` (or `typescript/` or `rust/`) to see commits from
+before the migration. [Migration sources](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/migration)
+records the original repositories and commit IDs. Package versions and
+publishing remain independent.
 
 ## Design Principles
 

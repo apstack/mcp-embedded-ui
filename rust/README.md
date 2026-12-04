@@ -250,7 +250,7 @@ cargo clippy --all-targets --all-features -- -D warnings
 
 ## Cross-Language Specification
 
-This crate implements the [mcp-embedded-ui](https://github.com/aiperceivable/mcp-embedded-ui) specification. The spec repo contains:
+This crate implements the [mcp-embedded-ui](https://github.com/aiperceivable/mcp-embedded-ui) specification. The shared protocol documents and template are in the monorepo:
 
 - [PROTOCOL.md](https://github.com/aiperceivable/mcp-embedded-ui/blob/main/docs/PROTOCOL.md) — endpoint spec, data shapes, security checklist
 - [explorer.html](https://github.com/aiperceivable/mcp-embedded-ui/blob/main/docs/explorer.html) — shared HTML template (identical across all language implementations)

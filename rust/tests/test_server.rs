@@ -1010,36 +1010,11 @@ async fn test_create_mount_call_tool_works() {
 }
 
 // ---------------------------------------------------------------------------
-// HTML template drift check — spec repo vs implementation
-// ---------------------------------------------------------------------------
-
-#[test]
-fn test_template_matches_spec_repo() {
-    let pkg_html = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src/explorer.html");
-    let spec_html = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../mcp-embedded-ui/docs/explorer.html");
-
-    if !spec_html.exists() {
-        return;
-    }
-
-    let pkg_content = std::fs::read_to_string(&pkg_html).expect("failed to read pkg html");
-    let spec_content = std::fs::read_to_string(&spec_html).expect("failed to read spec html");
-
-    assert_eq!(
-        pkg_content, spec_content,
-        "explorer.html has drifted from spec repo. \
-         Run: cp ../mcp-embedded-ui/docs/explorer.html src/explorer.html"
-    );
-}
-
-// ---------------------------------------------------------------------------
 // Prefill generation — F6/FR-1
 //
 // defaultFromSchema is JavaScript inside explorer.html. Its behaviour is
 // exercised in the TypeScript SDK, which ships the byte-identical template.
-// These assertions guard the same invariant here, and unlike the drift check
-// above they still run when the spec repo is not checked out alongside.
+// The repository-wide `make check-html` checks that the copies match.
 // ---------------------------------------------------------------------------
 
 fn explorer_template() -> String {

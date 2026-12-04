@@ -43,9 +43,9 @@ dev = [
 [project.urls]
 Homepage = "https://aiperceivable.github.io/mcp-embedded-ui/"
 Documentation = "https://github.com/aiperceivable/mcp-embedded-ui"
-Repository = "https://github.com/aiperceivable/mcp-embedded-ui-python"
-Issues = "https://github.com/aiperceivable/mcp-embedded-ui-python/issues"
-Changelog = "https://github.com/aiperceivable/mcp-embedded-ui-python/blob/main/CHANGELOG.md"
+Repository = "https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python"
+Issues = "https://github.com/aiperceivable/mcp-embedded-ui/issues"
+Changelog = "https://github.com/aiperceivable/mcp-embedded-ui/blob/main/python/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/mcp_embedded_ui"]

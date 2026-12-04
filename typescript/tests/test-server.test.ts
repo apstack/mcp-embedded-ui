@@ -797,47 +797,10 @@ describe("Public exports", () => {
 });
 
 // ---------------------------------------------------------------------------
-// HTML template drift check
-// ---------------------------------------------------------------------------
-
-describe("HTML template drift", () => {
-  it("embedded template matches spec repo", async () => {
-    const fs = await import("node:fs");
-    const path = await import("node:path");
-
-    const pkgPath = path.resolve(
-      import.meta.dirname ?? ".",
-      "..",
-      "src",
-      "explorer.html",
-    );
-    const specPath = path.resolve(
-      import.meta.dirname ?? ".",
-      "..",
-      "..",
-      "mcp-embedded-ui",
-      "docs",
-      "explorer.html",
-    );
-
-    if (!fs.existsSync(specPath)) {
-      // Skip if spec repo is not co-located (e.g., CI without sibling checkout)
-      return;
-    }
-
-    const pkgHtml = fs.readFileSync(pkgPath, "utf-8");
-    const specHtml = fs.readFileSync(specPath, "utf-8");
-    expect(pkgHtml).toBe(specHtml);
-  });
-});
-
-// ---------------------------------------------------------------------------
 // Prefill generation — F6/FR-1, criteria TC-1 / TC-17 / TC-18 / TC-19 / TC-20
 //
-// defaultFromSchema is JavaScript living inside explorer.html, which the
-// drift check above pins byte-for-byte against the spec repo — and every SDK
-// ships that same file. Executing it here therefore covers the shared
-// template, not just this package.
+// defaultFromSchema is JavaScript inside explorer.html. The repository-wide
+// `make check-html` ensures all SDKs ship the same template tested here.
 // ---------------------------------------------------------------------------
 
 type PrefillSchema = Record<string, unknown> | undefined;

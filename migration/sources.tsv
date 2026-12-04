@@ -1,0 +1,4 @@
+Path	Source	Original commit	Imported commit
+python	https://github.com/aiperceivable/mcp-embedded-ui-python	5fccaede5a7a1d57fd073313d3d305b1ad36855c	2db8d6a9402c230973fd107d035ebd4c356c2855
+typescript	https://github.com/aiperceivable/mcp-embedded-ui-typescript	f37829f0a7e23a43199364a31b9d194b8744ec81	e1ca83e3a47749c1bb7214942beba0b0385e6d8c
+rust	https://github.com/aiperceivable/mcp-embedded-ui-rust	024b9a979289e1704a7c6886b0b7d675ee73efb6	705a2024efccf630ebc6e9ce46488d7e2970d7c5

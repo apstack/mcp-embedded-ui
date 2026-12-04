@@ -10,7 +10,7 @@ This is the **Rust implementation**. The canonical protocol is defined in `../mc
 
 ## Reference Implementation
 
-The Python implementation at `../mcp-embedded-ui-python/` is the reference. The Rust port must maintain protocol compatibility: same endpoints, same JSON shapes, same HTML template.
+The Python implementation at `../python/` is the reference. The Rust port must maintain protocol compatibility: same endpoints, same JSON shapes, same HTML template.
 
 ---
 

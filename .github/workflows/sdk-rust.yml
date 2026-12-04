@@ -1,13 +1,19 @@
-name: CI
+name: Rust SDK
 
 permissions:
   contents: read
 
 on:
   push:
-    branches: ["main"]
+    branches: [main]
+    paths: ['rust/**', 'docs/explorer.html', '.github/workflows/sdk-rust.yml']
   pull_request:
-    branches: ["main"]
+    branches: [main]
+    paths: ['rust/**', 'docs/explorer.html', '.github/workflows/sdk-rust.yml']
+
+defaults:
+  run:
+    working-directory: rust
 
 jobs:
   test:
@@ -34,8 +40,8 @@ jobs:
           path: |
             ~/.cargo/registry
             ~/.cargo/git
-            target
-          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+            rust/target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('rust/Cargo.toml', 'rust/Cargo.lock') }}
           restore-keys: |
             ${{ runner.os }}-cargo-
 

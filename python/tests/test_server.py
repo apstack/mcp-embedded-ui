@@ -835,43 +835,11 @@ class TestPublicExports:
 
 
 # ---------------------------------------------------------------------------
-# HTML template drift check — spec repo vs implementation
-# ---------------------------------------------------------------------------
-
-class TestHtmlTemplateDrift:
-    def test_template_matches_spec_repo(self):
-        """Embedded HTML template must match the shared spec repo copy."""
-        import os
-
-        pkg_html = os.path.join(
-            os.path.dirname(__file__),
-            "..", "src", "mcp_embedded_ui", "explorer.html",
-        )
-        spec_html = os.path.join(
-            os.path.dirname(__file__),
-            "..", "..", "mcp-embedded-ui", "docs", "explorer.html",
-        )
-        pkg_html = os.path.normpath(pkg_html)
-        spec_html = os.path.normpath(spec_html)
-        if not os.path.exists(spec_html):
-            return
-        with open(pkg_html, encoding="utf-8") as f:
-            pkg_content = f.read()
-        with open(spec_html, encoding="utf-8") as f:
-            spec_content = f.read()
-        assert pkg_content == spec_content, (
-            "explorer.html has drifted from spec repo. "
-            "Run: cp ../mcp-embedded-ui/docs/explorer.html src/mcp_embedded_ui/explorer.html"
-        )
-
-
-# ---------------------------------------------------------------------------
 # Prefill generation — F6/FR-1
 #
 # defaultFromSchema is JavaScript inside explorer.html. Its behaviour is
 # exercised in the TypeScript SDK, which ships the byte-identical template.
-# These assertions guard the same invariant here, and unlike the drift check
-# above they still run when the spec repo is not checked out alongside.
+# The repository-wide `make check-html` checks that the copies match.
 # ---------------------------------------------------------------------------
 
 class TestPrefillTemplate:

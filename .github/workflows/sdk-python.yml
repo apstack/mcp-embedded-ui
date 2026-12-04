@@ -1,13 +1,19 @@
-name: CI
+name: Python SDK
 
 permissions:
   contents: read
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [main]
+    paths: ['python/**', 'docs/explorer.html', '.github/workflows/sdk-python.yml']
   pull_request:
-    branches: [ "main" ]
+    branches: [main]
+    paths: ['python/**', 'docs/explorer.html', '.github/workflows/sdk-python.yml']
+
+defaults:
+  run:
+    working-directory: python
 
 jobs:
   test:
@@ -30,6 +36,7 @@ jobs:
       with:
         python-version: ${{ matrix.python-version }}
         cache: pip
+        cache-dependency-path: python/pyproject.toml
 
     - name: Install dependencies
       run: |
