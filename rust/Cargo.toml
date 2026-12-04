@@ -1,14 +1,14 @@
 [package]
 name = "mcp-embedded-ui"
-version = "0.5.0"
+version = "0.5.2"
 edition = "2021"
 description = "A lightweight embedded Web UI for any MCP Server"
 license = "Apache-2.0"
 readme = "README.md"
 authors = ["aiperceivable <tercel.yi@gmail.com>"]
-homepage = "https://aiperceivable.github.io/mcp-embedded-ui/"
-repository = "https://github.com/aiperceivable/mcp-embedded-ui"
-documentation = "https://github.com/aiperceivable/mcp-embedded-ui"
+homepage = "https://apstack.github.io/mcp-embedded-ui/"
+repository = "https://github.com/apstack/mcp-embedded-ui"
+documentation = "https://docs.rs/mcp-embedded-ui"
 keywords = ["mcp", "ui", "explorer", "tools"]
 categories = [
     "web-programming",

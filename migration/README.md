@@ -7,7 +7,8 @@ monorepo. Original commit IDs and historical release tags remain in the old
 repositories; they were not copied into the monorepo's tag namespace.
 
 To land the migration, use a merge commit (not squash or rebase), so the
-imported commits remain reachable from `main`. No package is released by
-this migration. Before archiving the old repositories, verify the registry
-publishing permissions from the new repository and add migration links to
-the old repositories.
+imported commits remain reachable from `main`. The release workflow is manual:
+from the merged release commit, build from `python/`, `typescript/`, and `rust/`
+and publish to PyPI, npm, and crates.io respectively. Verify that all three
+registries show the intended versions before announcing the coordinated release.
+Before archiving the old repositories, add migration links there.

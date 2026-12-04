@@ -3,9 +3,9 @@
 A cross-language specification, shared assets, and SDKs for embedding a browser-based tool explorer into any [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) server.
 
 **Official SDKs:**
-[**Python** (PyPI)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python) |
-[**TypeScript** (npm)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/typescript) |
-[**Rust** (crates.io)](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/rust) |
+[**Python** (PyPI)](https://github.com/apstack/mcp-embedded-ui/tree/main/python) |
+[**TypeScript** (npm)](https://github.com/apstack/mcp-embedded-ui/tree/main/typescript) |
+[**Rust** (crates.io)](https://github.com/apstack/mcp-embedded-ui/tree/main/rust) |
 [**Go** (Coming Soon)]
 
 ---
@@ -13,7 +13,7 @@ A cross-language specification, shared assets, and SDKs for embedding a browser-
 ## Quick Start
 
 === "Python"
-    **SDK:** [`python/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python)
+    **SDK:** [`python/`](https://github.com/apstack/mcp-embedded-ui/tree/main/python)
 
     ```bash
     pip install mcp-embedded-ui
@@ -36,7 +36,7 @@ A cross-language specification, shared assets, and SDKs for embedding a browser-
     ```
 
 === "TypeScript"
-    **SDK:** [`typescript/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/typescript)
+    **SDK:** [`typescript/`](https://github.com/apstack/mcp-embedded-ui/tree/main/typescript)
 
     ```bash
     npm install mcp-embedded-ui
@@ -55,12 +55,12 @@ A cross-language specification, shared assets, and SDKs for embedding a browser-
     ```
 
 === "Rust"
-    **SDK:** [`rust/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/rust)
+    **SDK:** [`rust/`](https://github.com/apstack/mcp-embedded-ui/tree/main/rust)
 
     ```toml
     # Cargo.toml
     [dependencies]
-    mcp-embedded-ui = "0.5.0"
+    mcp-embedded-ui = "0.5"
     ```
 
     ```rust
@@ -147,7 +147,7 @@ setting with `git config --local --unset core.hooksPath`.
 ## SDK History
 
 Run `git log -- python/` (or `typescript/` or `rust/`) to see commits from
-before the migration. [Migration sources](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/migration)
+before the migration. [Migration sources](https://github.com/apstack/mcp-embedded-ui/tree/main/migration)
 records the original repositories and commit IDs. Package versions and
 publishing remain independent.
 

@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.5.2] - 2026-12-04
+
+- Moved development into `python/` in the shared repository. Package name and public API are unchanged.
+- Updated the packaged explorer and project metadata to point to the new repository.
+- Use `httpx2` for the development test client.
+
 ## [0.5.0] - 2026-08-20
 
 ### Changed

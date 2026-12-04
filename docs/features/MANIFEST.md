@@ -49,7 +49,7 @@ F6 (Try-It Console) ──→ F3 (Tool Execution API)  F7 (Tool Validation API)
 
 | Language | SDK source | Package registry |
 |----------|------------|------------------|
-| Python | [`python/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/python) | [PyPI](https://pypi.org/project/mcp-embedded-ui/) |
-| TypeScript | [`typescript/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/typescript) | [npm](https://www.npmjs.com/package/mcp-embedded-ui) |
-| Rust | [`rust/`](https://github.com/aiperceivable/mcp-embedded-ui/tree/main/rust) | [crates.io](https://crates.io/crates/mcp-embedded-ui) |
+| Python | [`python/`](https://github.com/apstack/mcp-embedded-ui/tree/main/python) | [PyPI](https://pypi.org/project/mcp-embedded-ui/) |
+| TypeScript | [`typescript/`](https://github.com/apstack/mcp-embedded-ui/tree/main/typescript) | [npm](https://www.npmjs.com/package/mcp-embedded-ui) |
+| Rust | [`rust/`](https://github.com/apstack/mcp-embedded-ui/tree/main/rust) | [crates.io](https://crates.io/crates/mcp-embedded-ui) |
 | Go | — | Planned. `PROTOCOL.md` already carries the Go type and validator mapping so an implementation has a spec to follow; no SDK is published yet. |

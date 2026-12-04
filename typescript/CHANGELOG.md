@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.5.2] - 2026-12-04
+
+- Moved development into `typescript/` in the shared repository. Package name and public API are unchanged.
+- Updated the packaged explorer and project metadata to point to the new repository.
+
 ## [0.5.1] - 2026-11-18
 
 ### Changed

@@ -1,6 +1,6 @@
 # mcp-embedded-ui (TypeScript)
 
-The TypeScript implementation of [mcp-embedded-ui](https://github.com/aiperceivable/mcp-embedded-ui) — a browser-based tool explorer for any [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) server.
+The TypeScript implementation of [mcp-embedded-ui](https://github.com/apstack/mcp-embedded-ui) — a browser-based tool explorer for any [MCP](https://modelcontextprotocol.io/) (Model Context Protocol) server.
 
 ## What is this?
 
@@ -214,11 +214,11 @@ npx tsx examples/node-demo.ts
 
 ## Cross-Language Specification
 
-This package implements the [mcp-embedded-ui](https://github.com/aiperceivable/mcp-embedded-ui) specification. The shared protocol documents and template are in the monorepo:
+This package implements the [mcp-embedded-ui](https://github.com/apstack/mcp-embedded-ui) specification. The shared protocol documents and template are in the monorepo:
 
-- [PROTOCOL.md](https://github.com/aiperceivable/mcp-embedded-ui/blob/main/docs/PROTOCOL.md) — endpoint spec, data shapes, security checklist
-- [explorer.html](https://github.com/aiperceivable/mcp-embedded-ui/blob/main/docs/explorer.html) — shared HTML template (identical across all language implementations)
-- [Feature specs](https://github.com/aiperceivable/mcp-embedded-ui/blob/main/docs/features/MANIFEST.md) — detailed requirements and test criteria
+- [PROTOCOL.md](https://github.com/apstack/mcp-embedded-ui/blob/main/docs/PROTOCOL.md) — endpoint spec, data shapes, security checklist
+- [explorer.html](https://github.com/apstack/mcp-embedded-ui/blob/main/docs/explorer.html) — shared HTML template (identical across all language implementations)
+- [Feature specs](https://github.com/apstack/mcp-embedded-ui/blob/main/docs/features/MANIFEST.md) — detailed requirements and test criteria
 
 ## License
 
