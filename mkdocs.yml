@@ -2,7 +2,7 @@ site_name: mcp-embedded-ui
 site_description: Cross-language specification for embedding a browser-based tool explorer into any MCP server.
 site_url: https://apstack.github.io/mcp-embedded-ui/
 repo_url: https://github.com/apstack/mcp-embedded-ui
-repo_name: aiperceivable/mcp-embedded-ui
+repo_name: apstack/mcp-embedded-ui
 
 docs_dir: docs
 

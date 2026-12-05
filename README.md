@@ -60,7 +60,7 @@ A cross-language specification, shared assets, and SDKs for embedding a browser-
     ```toml
     # Cargo.toml
     [dependencies]
-    mcp-embedded-ui = "0.5"
+    mcp-embedded-ui = "0.5.0"
     ```
 
     ```rust
